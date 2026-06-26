@@ -1,0 +1,6 @@
+{
+  "name": "Marviz Beauty Lounge",
+  "description": "Premium luxury ladies beauty salon & bridal studio in Latifabad, Hyderabad, Pakistan. Designed for WhatsApp inquiries, bridal makeovers, and beauty appointments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
